@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JS Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <div class="calculator" id="calculator">
+      <div class="calculator__display" id="display" aria-live="polite">0</div>
+      <div class="calculator__keys" id="keys">
+        <button type="button" class="key--operator" data-action="add">+</button>
+        <button type="button" class="key--operator" data-action="subtract">-</button>
+        <button type="button" class="key--operator" data-action="multiply">&times;</button>
+        <button type="button" class="key--operator" data-action="divide">&divide;</button>
+
+        <button type="button">7</button>
+        <button type="button">8</button>
+        <button type="button">9</button>
+
+        <button type="button">4</button>
+        <button type="button">5</button>
+        <button type="button">6</button>
+
+        <button type="button">1</button>
+        <button type="button">2</button>
+        <button type="button">3</button>
+
+        <button type="button">0</button>
+        <button type="button" data-action="decimal">.</button>
+        <button type="button" data-action="clear" id="clear-btn">AC</button>
+
+        <button type="button" class="key--equal" data-action="calculate">=</button>
+      </div>
+    </div>
+  </main>
+  <script src="script.js" defer></script>
+</body>
+</html>
