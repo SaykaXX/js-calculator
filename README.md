@@ -1,5 +1,7 @@
 # JS Calculator
 
+[![Maintainability](https://qlty.sh/gh/SaykaXX/projects/js-calculator/maintainability.svg)](https://qlty.sh/gh/SaykaXX/projects/js-calculator)
+
 Классический веб-калькулятор на чистом **HTML**, **CSS** и **JavaScript**, выполненный в стиле сетки с выделенной кнопкой `=` и поддержкой базовых вычислений.
 
 <p align="center">
