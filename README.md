@@ -2,6 +2,10 @@
 
 Классический веб-калькулятор на чистом **HTML**, **CSS** и **JavaScript**, выполненный в стиле сетки с выделенной кнопкой `=` и поддержкой базовых вычислений.
 
+<p align="center">
+  <img src="assets/demo.gif" width="700" alt="Демонстрация работы JS Calculator">
+</p>
+
 ## Возможности
 
 * **Базовые арифметические операции:** сложение (`+`), вычитание (`-`), умножение (`×`) и деление (`÷`).
@@ -14,6 +18,8 @@
 
 ```text
 js-calculator/
+├── assets/
+│   └── demo.gif # Демонстрация работы приложения
 ├── index.html   # Разметка интерфейса калькулятора
 ├── style.css    # Стили, раскладка на CSS Grid и состояния кнопок
 └── script.js    # Логика вычислений и обработка нажатий
@@ -23,7 +29,7 @@ js-calculator/
 
 1. Склонируйте репозиторий или скачайте файлы проекта:
    ```bash
-   git clone [https://github.com/SaykaXX/js-calculator.git](https://github.com/SaykaXX/js-calculator.git)
+   git clone https://github.com/SaykaXX/js-calculator.git
    ```
 2. Перейдите в папку проекта:
    ```bash
